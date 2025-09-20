@@ -1,0 +1,10 @@
+RewriteEngine On
+
+# Redirect www to non-www with HTTPS
+RewriteCond %{HTTP_HOST} ^www\.paraskaushal\.com [NC]
+RewriteRule ^(.*)$ https://paraskaushal.com/$1 [L,R=301]
+
+# Force HTTPS for non-www
+RewriteCond %{HTTPS} off
+RewriteRule ^(.*)$ https://paraskaushal.com/$1 [L,R=301]
+

@@ -1,0 +1,11 @@
+{
+    "emmet.extensionsPath": [
+        "\"emmet.includeLanguages\": { \"javascript\": \"html\": \"php\" }"
+    ],
+    "emmet.includeLanguages": {
+        "\"emmet.includeLanguages\": { \"javascript\": \"html\":\"php\" }": ""
+    },
+    "cSpell.words": [
+        "YESSSSSSSSSSSSSS"
+    ]
+}
